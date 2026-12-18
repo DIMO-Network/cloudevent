@@ -59,7 +59,7 @@ tools: tools-golangci-lint ## Install all tools
 
 tools-golangci-lint: ## Install golangci-lint
 	@mkdir -p $(PATHINSTBIN)
-	curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | BINARY=golangci-lint bash -s -- ${GOLANGCI_VERSION}
+	curl -sSfL https://golangci-lint.run/install.sh | BINARY=golangci-lint bash -s -- ${GOLANGCI_VERSION}
 
 clickhouse: ## Run the clickhouse container
 	go run ./cmd/clickhouse-container
